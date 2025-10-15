@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📚 Documentation
+    url: https://github.com/baalaganeshr/local-agent-0.1/blob/main/README.md
+    about: Check out our documentation for setup guides and examples
+  - name: 💬 Discussions
+    url: https://github.com/baalaganeshr/local-agent-0.1/discussions
+    about: Ask questions and discuss ideas with the community
+  - name: 🔧 Open Interpreter Docs
+    url: https://docs.openinterpreter.com/
+    about: Official Open Interpreter documentation
+  - name: 🦙 Ollama Documentation
+    url: https://ollama.ai/
+    about: Official Ollama documentation and model library

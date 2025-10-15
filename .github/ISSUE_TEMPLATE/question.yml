@@ -1,0 +1,80 @@
+name: Question or Help
+description: Ask a question or get help using Local Agent
+title: "[QUESTION] "
+labels: ["question", "help-wanted"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reaching out! We're here to help. Please provide details about your question.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Your Question
+      description: What do you need help with?
+      placeholder: How do I...?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      description: What is your question about?
+      options:
+        - Installation/Setup
+        - Ollama Configuration
+        - Model Selection
+        - File Organization Tasks
+        - Performance Issues
+        - Error Understanding
+        - Best Practices
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: What Have You Tried?
+      description: What steps have you already taken to solve this?
+      placeholder: |
+        I tried...
+        I checked...
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Provide any relevant context about your setup or situation
+      placeholder: |
+        OS: Windows 11
+        Model: qwen2.5-coder:7b
+        What I'm trying to do: ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: error
+    attributes:
+      label: Error Messages (if any)
+      description: Include any error messages you're seeing
+      render: shell
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I have checked the documentation
+          required: false
+        - label: I have searched existing issues
+          required: true
+        - label: This is not a bug report (use Bug Report template instead)
+          required: true
